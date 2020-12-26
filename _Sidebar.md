@@ -3,4 +3,4 @@
 **AWS Guides**
 
 * [Setup external domain with AWS Route 53](https://github.com/chrismigut/blog/wiki/Setup-an-external-domain-with-AWS-Route-53)
-* [Github repo using custom domain with AWS Route 53](https://github.com/chrismigut/blog/wiki/Github-repo-using-custom-domain-with-AWS-Route-53)
+* [GitHub static website hosting using custom domain with AWS Route53](https://github.com/chrismigut/blog/wiki/Github-repo-using-custom-domain-with-AWS-Route-53)
