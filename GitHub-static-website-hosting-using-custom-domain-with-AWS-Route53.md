@@ -64,7 +64,7 @@ You already have...
 ***
 **End Result:**
 
-If someone either references the original GitHub link to the repo or uses the custom domain - they will be forward to the new url. 
+If someone either references the original GitHub link or uses new custom domain - they will be forward to the new url. 
 
 ![end result, traffic is routed to new domain](https://github.com/chrismigut/blog/blob/gh-pages/pictures/setup-aws-github-pages/end-result-custom-domain.png)
 
