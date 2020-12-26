@@ -35,3 +35,5 @@ You already have...
 
 
 Setup Https record:
+We'll create a CNAME record and provide our account information, <account name>.github.io 
+![our github account for cname record](https://github.com/chrismigut/blog/blob/gh-pages/pictures/setup-aws-github-pages/create-https-cname-record-route53.png)
