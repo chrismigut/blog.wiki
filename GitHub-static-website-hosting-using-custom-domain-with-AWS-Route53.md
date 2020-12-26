@@ -11,3 +11,27 @@ You already have...
 * A GitHub repository with GitHub Pages enabled. 
 
 **Steps:**
+1. Login into your AWS account and navigate to Route53.
+2. Go to the your host zone that is already attached to your domain. 
+3. Create a new record.
+> At this point we have two options, if we only want either http or https.
+> * **Http**, we'll create an **'A' Record type**.
+> * **Https**, we'll create an **CNAME Record type**. 
+
+**Setup Http record:**
+> Will need to grab the GitHub ip address from 
+[GitHub pages reference documentation](https://docs.github.com/en/free-pro-team@latest/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site).
+
+> At the time of writing, those ip addresses are as follows:
+> * 185.199.108.153
+> * 185.199.109.153
+> * 185.199.110.153
+> * 185.199.111.153
+
+> And paste those ip addresses under value box in the A record type. 
+
+> ![github pages ip addresses for 'a record' type](https://github.com/chrismigut/blog/blob/gh-pages/pictures/setup-aws-github-pages/create-http-a-record-route53.png)
+ 
+
+
+Setup Https record:
