@@ -11,6 +11,18 @@ You already have...
 * A GitHub repository with GitHub Pages enabled. 
 
 **Steps:**
+
+***
+
+**GitHub:**
+
+> After following the steps outlined by the GitHub documentation.
+> At the root of your repo, you want to make sure that you have created a file name **CNAME**. 
+
+> Within this file, you will have the subdomain that this repo will be referenced.  
+> ![cname file created with subdomain listed within github](https://github.com/chrismigut/blog/blob/gh-pages/pictures/setup-aws-github-pages/create-cname-file-within-github.png)
+
+**AWS:**
 1. Login into your AWS account and navigate to Route53.
 2. Go to the your host zone that is already attached to your domain. 
 3. Create a new record.
@@ -41,6 +53,7 @@ You already have...
 > We can verify that the record has been created in the hosted zone dashboard.
 > ![verify record creation in route53](https://github.com/chrismigut/blog/blob/gh-pages/pictures/setup-aws-github-pages/record-created-cname-route53.png)
 
+**GitHub:**
 > Once we have created our record in Route53, we will head back to GitHub repo. 
 > Go to repo settings and back to the GitHub Pages section. 
 
