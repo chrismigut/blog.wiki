@@ -37,3 +37,12 @@ You already have...
 **Setup Https record:**
 > We'll create a CNAME record and provide our account information, <**account name**>.github.io 
 > ![our github account for cname record](https://github.com/chrismigut/blog/blob/gh-pages/pictures/setup-aws-github-pages/create-https-cname-record-route53.png)
+
+> We can verify that the record has been created in the hosted zone dashboard.
+> ![verify record creation in route53](https://github.com/chrismigut/blog/blob/gh-pages/pictures/setup-aws-github-pages/record-created-cname-route53.png)
+
+Once we have created our record in Route53, we will head back to GitHub repo. 
+Go to repo settings and back to the GitHub Pages section. 
+
+Once you check to enable Https, you will see the publish url change to reflect the custom domain. 
+![enable https within github pages](https://github.com/chrismigut/blog/blob/gh-pages/pictures/setup-aws-github-pages/https-enabled-github-pages.PNG)
