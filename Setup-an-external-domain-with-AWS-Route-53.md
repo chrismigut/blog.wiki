@@ -51,6 +51,6 @@ Route53 is integrated with a number of other aws services. Route53 handles a num
 
 ***
 
-Resources:
-[AWS Route53 Service](https://aws.amazon.com/route53/)
-[AWS Route53 Documents](https://docs.aws.amazon.com/route53/?id=docs_gateway)
+**Resources:**
+* [AWS Route53 Service](https://aws.amazon.com/route53/)
+* [AWS Route53 Documents](https://docs.aws.amazon.com/route53/?id=docs_gateway)
