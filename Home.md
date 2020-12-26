@@ -1,1 +1,4 @@
-Welcome to the blog wiki!
+**AWS Guides:**
+> AWS Route53
+> * [Setup external domain with AWS Route 53](https://github.com/chrismigut/blog/wiki/Setup-an-external-domain-with-AWS-Route-53)
+
