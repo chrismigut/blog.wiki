@@ -11,7 +11,7 @@ Apps:
 > * The information can be sent to the backend 
 
 **Resources**:
-> https://stackoverflow.com/questions/6278152/draw-a-connecting-line-between-two-elements
-> https://ej2.syncfusion.com/vue/documentation/diagram/connectors/
+> * https://stackoverflow.com/questions/6278152/draw-a-connecting-line-between-two-elements 
+> * https://ej2.syncfusion.com/vue/documentation/diagram/connectors/
 
 ***
