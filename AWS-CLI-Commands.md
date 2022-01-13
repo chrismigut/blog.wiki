@@ -10,4 +10,7 @@ Profile:
 >    * **Linux / MacOS**: export AWS_PROFILE=user1
 >    * **Windows**: setx AWS_PROFILE user1
 
+https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-profiles.html
+
+
 ### Services
